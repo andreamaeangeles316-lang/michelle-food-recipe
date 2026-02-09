@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andrea's Food Order Website</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+nav {
+  background: black;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+header {
+  background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center/cover;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+section {
+  padding: 30px 20px;
+}
+
+.food-card {
+  background: #1c1c1c;
+  margin: 20px 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.food-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.food-info {
+  padding: 15px;
+}
+
+button {
+  background: orange;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.details {
+  display: none;
+  margin-top: 10px;
+  background: #333;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+footer {
+  background: black;
+  text-align: center;
+  padding: 15px;
+}
+</style>
+
+<script>
+function toggleDetails(id) {
+  var x = document.getElementById(id);
+  if (x.style.display === "none" || x.style.display === "") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+
+function orderFood(name) {
+  alert("You ordered: " + name + "\nThank you for your order!");
+}
+</script>
+</head>
+
+<body>
+
+<nav>
+  <a href="#menu">Order Menu</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Delicous Food</h1>
+</header>
+
+<section id="menu">
+  <h2>Order Menu</h2>
+
+  <!-- Banana Bread -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec">
+    <div class="food-info">
+      <h3>Banana Bread</h3>
+      <button onclick="toggleDetails('d1')">View Recipe</button>
+      <button onclick="orderFood('Banana Bread')">Order</button>
+
+      <div class="details" id="d1">
+        <b>Ingredients:</b>
+        <ul>
+          <li>2 bananas</li>
+          <li>1 cup flour</li>
+          <li>1/2 cup sugar</li>
+          <li>1 egg</li>
+        </ul>
+        <b>How to cook:</b>
+        <p>1.Preheat the oven to 180°C (350°F). Grease a small baking pan.
+<p>2.Peel the bananas and mash them in a bowl until smooth.</p>
+<p>3.Add the egg and sugar to the mashed bananas. Mix well.</p>
+<p>4.Add the flour and stir until it becomes a smooth batter.</p>
+<p>5.Pour the mixture into the greased pan.</p>
+<p>6.Bake for 25–30 minutes or until a toothpick inserted in the center comes out clean.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cake -->
+  <div class="food-card">
+    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587 ">
+    <div class="food-info">
+      <h3>Cake</h3>
+      <button onclick="toggleDetails('d2')">View Recipe</button>
+      <button onclick="orderFood('Cake')">Order</button>
+
+      <div class="details" id="d2">
+        <b>Ingredients:</b>
+        <ul>
+          <li>Flour</li>
+          <li>Milk</li>
+          <li>Egg</li>
+          <li>Sugar</li>
+        </ul>
+        <b>How to cook:</b>
+        <p>1.Preheat the oven to 180°C (350°F). Grease a cake pan with butter or oil.</p>
+<p>2.In a bowl, mix the dry ingredients: flour, sugar, cocoa powder, baking soda, baking powder, and salt.</p>
+<p>3.Add the eggs, oil, milk, and vanilla. Mix well until smooth.</p>
+<p>4.Pour the batter into the prepared cake pan.</p>
+<p>5.Bake for 30–35 minutes or until a toothpick inserted in the center comes out clean.</p>
+<p>6.Let the cake cool for 10–15 minutes, then remove from the pan.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Garlic Butter Chicken -->
+  <div class="food-card">
+    <img src="Garlic Butter Chicken.jpg">
+    <div class="food-info">
+      <h3>Garlic Butter Chicken</h3>
+      <button onclick="toggleDetails('d3')">View Recipe</button>
+      <button onclick="orderFood('Garlic Butter Chicken')">Order</button>
+
+      <div class="details" id="d3">
+        <b>Ingredients:</b>
+        <ul>
+          <li>Chicken</li>
+          <li>Garlic</li>
+          <li>Butter</li>
+          <li>Salt & pepper</li>
+        </ul>
+        <b>How to cook:</b>
+        <p>1.Pat chicken dry and season with salt, pepper, and herbs.</p>
+<p>2.Sear chicken in a mix of butter and olive oil over medium-high heat until golden brown (about 4-5 mins per side). Remove chicken from the pan.</p>
+<p>3.Lower heat. Add more butter and garlic to the same pan, sautéing for 1-2 minutes until fragrant.</p>
+<p>4.Deglaze: Add white wine or chicken broth, scraping up the browned bits.</p>
+<p>5.Return the chicken to the pan, coating it with the sauce, and simmer for 1-2 minutes until cooked through. Garnish with parsley and lemon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>This is a simple food ordering website with recipes created by Michelle S. Balberan.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: michellebalberan909@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Andrea Mae Angeles</p>
+</footer>
+
+</body>
+</html>
